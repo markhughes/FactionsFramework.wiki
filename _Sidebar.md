@@ -1,4 +1,4 @@
-These examples are simple ways to use the Factions Framework. They should give a good understanding of how to use the plugin - because it's so simple.
+Examples:
 
 * Getting Started
 * Working with players
