@@ -1,4 +1,3 @@
-
 | [Factions Framework](https://github.com/MarkehMe/FactionsFramework/wiki) |
 |:-:|
 | [Plugins](https://github.com/MarkehMe/FactionsFramework/wiki/plugins) |
