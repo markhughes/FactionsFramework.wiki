@@ -1,5 +1,3 @@
-# FactionsFramework
-
 ## Developers
 
 Here are some great topics to help you get started.
