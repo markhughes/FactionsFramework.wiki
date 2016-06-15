@@ -1,4 +1,3 @@
-# Setting up development environment
 Having your development environment in place is easy. Simply reference FactionsFramework, make your plugin depend on FactionsFramework, and you're ready to go.
 
 ## Shading, Shadowing, FatJar, etc
